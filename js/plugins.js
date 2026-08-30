@@ -45,5 +45,6 @@ var $plugins =
 {"name":"TouchInputDispatcher","status":true,"description":"タッチ入力と連動してコモンイベントを起動できます。","parameters":{}},
 {"name":"PictureUtility","status":true,"description":"表示中のピクチャの一部の値だけを変更/取得する関数集","parameters":{}},
 {"name":"BindVariableDisplay","status":true,"description":"特定の変数をウィンドウに表示する際のプロパティを設定します","parameters":{}},
-{"name":"EventRelativeCoords","status":true,"description":"２つのイベントの相対位置を変数に保存、ウィンドウに表示できます","parameters":{}}
+{"name":"EventRelativeCoords","status":true,"description":"２つのイベントの相対位置を変数に保存、ウィンドウに表示できます","parameters":{}},
+{"name":"FixImageLoadRace","status":true,"description":"Prevents stale async bitmap load callbacks from crashing on null width.","parameters":{}}
 ];
